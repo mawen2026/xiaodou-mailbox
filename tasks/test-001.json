@@ -1,7 +1,0 @@
-{
-  "id": "test-001",
-  "title": "测试任务：回个话",
-  "instruction": "在 results 文件夹新建一个文件 test-001-result.md，里面写一句话：小豆收到测试任务。这是第一次联通测试，不用做别的。",
-  "created_by": "muse",
-  "created_at": "2026-12-07T20:30:00+08:00"
-}
